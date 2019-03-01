@@ -1,1 +1,1 @@
-Welcome to the KFQ-POST wiki!
+右侧是各个精华帖列表,点击观看
