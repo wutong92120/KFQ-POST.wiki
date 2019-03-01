@@ -1,5 +1,5 @@
-作者:DionGlover
-时间:2014-05-19 10:20:58
+### 作者:DionGlover
+### 时间:2014-05-19 10:20:58
 杂谈一：<a href="kanqiu://bbs/topic/5745582">http://bbs.hupu.com/5745582.html</a>  
 杂谈二上部：<a href="kanqiu://bbs/topic/5798659">http://bbs.hupu.com/5798659.html</a>  
 杂谈二下部：<a href="kanqiu://bbs/topic/5981306">http://bbs.hupu.com/5981306.html</a>  
